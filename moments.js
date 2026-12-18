@@ -1,7 +1,7 @@
 /* Studio phone showroom (Oct 12 2026, Anthony: "I don't want that message in the apps... one message outside the phones for all"). When this system is shown inside another page, the LIVE SHOWROOM ribbon does not draw; the Studio says it once, under the phones. Opened on its own, nothing changes. */
 (function(){try{if(window.self!==window.top){var s=document.createElement("style");s.textContent=".ribbon{display:none!important}";(document.head||document.documentElement).appendChild(s);}}catch(e){}})();
 /* =============================================================================
-   Moments OS — the operating system for a solo photographer or videographer.
+   Moments OS — the accelerated office system for a solo photographer or videographer.
    Accelerated Experiences LLC · Post Falls, Idaho.
 
    THE NUMBER NOBODY IN THIS TRADE COMPUTES
@@ -583,11 +583,11 @@
   function ribbon(){
     if(!isSample()) return null;
     return el('<div class="ribbon"><span class="live">LIVE SHOWROOM</span>'+
-      ' this is the real operating system, not a slideshow. Type anywhere; it saves in your browser. '+
+      ' this is the real accelerated office system, not a slideshow. Type anywhere; it saves in your browser. '+
       'The studio, clients and jobs below are a realistic sample book. '+
       '<button class="linkbtn" id="goLiveBtn">Start with a clean slate</button></div>');
   }
-  function footer(){ return el('<div class="ae-credit"><a href="https://www.aexperiences.com/" class="ae-triad" aria-label="AOS — Accelerated Experiences LLC"><img src="/marks/aos/aos-business.png" alt="Accelerated Operating Systems" style="height:30px;width:auto;vertical-align:middle"></a><br>Moments OS is a '+
+  function footer(){ return el('<div class="ae-credit"><a href="https://www.aexperiences.com/" class="ae-triad" aria-label="AOS — Accelerated Experiences LLC"><img src="/marks/aos/aos-business.png" alt="Accelerated Office Systems" style="height:30px;width:auto;vertical-align:middle"></a><br>Moments OS is a '+
     'white-label product — your studio name and colours replace ours.</div>'); }
   function toast(m){ var w=document.getElementById("toast-wrap"); if(!w) return;
     var t=el('<div class="toast">'+esc(m)+'</div>'); w.appendChild(t);
